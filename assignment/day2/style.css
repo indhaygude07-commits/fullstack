@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+.container{
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+}
+.topcontainer{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    
+    align-items: center;
+    justify-content:space-between;
+}
+.astrik{
+    margin-top: 50px;
+    font-weight: 900;
+    font-size: 100px;
+    color: antiquewhite;
+}
+.topright{
+    color: antiquewhite;
+}
+
+.txtlogo{
+    width: 50px;
+    height: 40px;
+
+}
+.middlebox{
+    height: 50%;
+    display: flex;
+    margin-bottom: 120px;
+}
+.left{
+    padding-left: 15px;
+    padding-top: 320px;
+    width: 40%;
+}
+.right{
+    width: 60%;
+    padding: 5px;
+}
+.righthead{
+    margin-bottom: 20px ;
+}
+.description{
+    font-size: 10px;
+    padding-left: 10px;
+    padding-right: 50%;
+    margin-bottom: 50px;
+}
+.horview{
+    height: 60%;
+    display: flex;
+    border-radius: 35px;
+    align-items: center;
+    justify-content:space-between;
+    padding: 5px;
+    overflow: clip;
+}
+.imgbox{
+    border-radius: 35px;
+    width: 30%;
+    height: 95%;
+    object-fit: cover;
+    overflow: clip;
+}
+.horviewimg{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.bottombox{
+    
+    height: 15%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    overflow: clip;
+}
+.bottomhead{
+    margin-top: 10px;
+    
+    height: 40%;
+    font-size: 12px;
+}
+.bottomdescription{
+    margin-top: 10px;
+    height: 60%;
+    padding: 10px 450px ;
+    padding-top: 10px;
+    font-size: 10px;
+}

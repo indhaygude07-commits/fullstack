@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background: #f2f2f2;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.container {
+  width: 100%;
+  height: 100%;
+  border-radius: 35px;
+  overflow:auto;
+  position: relative;
+  display: flex;
+  background: #f5e8b7;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* LEFT SIDE */
+.left {
+  width: 60%;
+  background: #f7c600;
+  padding: 50px 70px;
+  position: relative;
+}
+
+/* RIGHT SIDE */
+.right {
+  width: 40%;
+  background: #eeece7;
+  position: relative;
+}
+
+/* LOGO */
+.logo {
+  width: 150px;
+  margin-bottom: 120px;
+}
+
+.small-heading {
+  letter-spacing: 8px;
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 120px;
+  line-height: 1;
+  margin-bottom: 30px;
+  font-weight: 800;
+  color: #000;
+}
+
+.description {
+  width: 520px;
+  font-size: 24px;
+  line-height: 1.8;
+  color: #222;
+  margin-bottom: 70px;
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.line {
+  width: 70px;
+  height: 4px;
+  background: #000;
+}
+
+/* PIKACHU IMAGE */
+.pikachu {
+  position: absolute;
+  width: 700px;
+  right: 170px;
+  top: 140px;
+}
+
+/* MENU */
+.menu {
+  position: absolute;
+  top: 50px;
+  right: 60px;
+  z-index: 20;
+  cursor: pointer;
+}
+
+.menu span {
+  display: block;
+  width: 50px;
+  height: 5px;
+  background: #000;
+  margin: 10px 0;
+  border-radius: 5px;
+}
+
+/* SIDE DOTS */
+.dots {
+  position: absolute;
+  right: 35px;
+  top: 70%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #f7c600;
+  opacity: 0.5;
+}
+
+.dot.active {
+  background: #000;
+  opacity: 1;
+}
+
+/* POKEBALL */
+.pokeball {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border: 18px solid rgba(0, 0, 0, 0.08);
+  border-radius: 50%;
+  left: -40px;
+  bottom: -40px;
+}
+
